@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net9.0</TargetFrameworks>
+    <AssemblyName>MinimalApi.Guardrails</AssemblyName>
+    <RootNamespace>MinimalApi.Guardrails</RootNamespace>
+    <PackageId>MinimalApi.Guardrails</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>MinimalApi.Guardrails Contributors</Authors>
+    <Description>Guardrails for ASP.NET Core Minimal APIs: unified validation, binding error handling, and OpenAPI enrichment.</Description>
+    <PackageTags>minimal-api;aspnetcore;validation;problem-details;openapi</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/your-org/MinimalApi.Guardrails</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/your-org/MinimalApi.Guardrails</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="MinimalApi.Guardrails.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="../../CHANGELOG.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
